@@ -11,11 +11,14 @@ In the below screenshot, F-Measure, Precision and Recall are reported.
 ![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/PFR.png)
  
 
-As per the training dataset, the bounding box in the below screenshot represents Object1
+As per the training dataset, the bounding box in the below screenshot represents Object1.
+
 ![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/Object1.JPG)
  
 
-Similarly, the bounding box in the below screenshot represents Object2
+Similarly, the bounding box in the below screenshot represents Object2.
+
+![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/Object2.JPG)
  
 
 
