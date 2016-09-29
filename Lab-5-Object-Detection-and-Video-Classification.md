@@ -3,7 +3,7 @@ Firstly, we have done Object Detection for the input video and extracted Feature
 
 The below screenshot shows the confusion matrix  for the two objects which predicts the performmance of a model as we can see the truth value of objects is 1, which clearly implies that it is a perfect model.
 
-![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/ConfusionMatrix.png)
+![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/ConfusionMatrix.JPG)
  
 
 In the below screenshot, F-Measure, Precision and Recall are reported.
