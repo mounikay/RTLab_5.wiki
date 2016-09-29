@@ -7,6 +7,8 @@ The below screenshot shows the confusion matrix  for the two objects which predi
  
 
 In the below screenshot, F-Measure, Precision and Recall are reported.
+
+https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/PFR.png
  
 
 As per the training dataset, the bounding box in the below screenshot represents Object1
