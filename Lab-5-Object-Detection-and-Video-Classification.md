@@ -13,6 +13,8 @@ In the below screenshot, F-Measure, Precision and Recall are reported.
 
 As per the training dataset, the bounding box in the below screenshot represents Object1.
 
+
+
 ![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/Object1.JPG)
  
 
@@ -21,5 +23,7 @@ Similarly, the bounding box in the below screenshot represents Object2.
 ![](https://github.com/mounikay/RTLab_5/blob/master/LabAssignment5/Screenshots/Object2.JPG)
  
 
+Panopto Video Link: 
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7180a304-afb9-4a40-96a4-cd96876d6016
  
